@@ -1,0 +1,66 @@
+{
+  "resumen": {
+    "acc": 0.872,
+    "f1_macro": 0.8700847649197373,
+    "f1_pond": 0.8700847649197374,
+    "acc_pm1": 0.9873333333333333,
+    "qwk": 0.9698024247867085,
+    "exp": "literatura (aleatoria)",
+    "seed": 42,
+    "n_train": 12150,
+    "epoca_mejor": 19,
+    "epocas_totales": 20,
+    "t_entrenamiento_s": 1324
+  },
+  "por_clase": {
+    "0": {
+      "precision": 0.9259259259259259,
+      "recall": 1.0,
+      "f1-score": 0.9615384615384616,
+      "support": 250.0
+    },
+    "R": {
+      "precision": 0.9518072289156626,
+      "recall": 0.948,
+      "f1-score": 0.9498997995991983,
+      "support": 250.0
+    },
+    "MR": {
+      "precision": 0.9090909090909091,
+      "recall": 0.88,
+      "f1-score": 0.8943089430894309,
+      "support": 250.0
+    },
+    "MRMS": {
+      "precision": 0.8260869565217391,
+      "recall": 0.836,
+      "f1-score": 0.831013916500994,
+      "support": 250.0
+    },
+    "MS": {
+      "precision": 0.776255707762557,
+      "recall": 0.68,
+      "f1-score": 0.7249466950959488,
+      "support": 250.0
+    },
+    "S": {
+      "precision": 0.8314606741573034,
+      "recall": 0.888,
+      "f1-score": 0.8588007736943907,
+      "support": 250.0
+    },
+    "accuracy": 0.872,
+    "macro avg": {
+      "precision": 0.8701045670623495,
+      "recall": 0.8719999999999999,
+      "f1-score": 0.8700847649197373,
+      "support": 1500.0
+    },
+    "weighted avg": {
+      "precision": 0.8701045670623495,
+      "recall": 0.872,
+      "f1-score": 0.8700847649197374,
+      "support": 1500.0
+    }
+  }
+}

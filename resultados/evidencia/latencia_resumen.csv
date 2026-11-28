@@ -1,0 +1,9 @@
+arquitectura,dispositivo,parametros_M,mediana_ms,p5_ms,p95_ms,variacion_entre_reps
+mobilenet_v2,cpu,2.23,35.66,33.47,84.53,0.55
+mobilenet_v2,cuda,2.23,5.04,4.77,6.73,0.02
+efficientnet_b0,cpu,4.02,40.64,38.42,104.05,0.37
+efficientnet_b0,cuda,4.02,8.05,7.6,9.46,0.11
+densenet121,cpu,6.96,124.65,118.58,332.65,1.16
+densenet121,cuda,6.96,16.22,14.27,21.22,2.54
+resnet50,cpu,23.52,126.19,119.67,366.34,0.41
+resnet50,cuda,23.52,6.0,5.7,7.85,0.08

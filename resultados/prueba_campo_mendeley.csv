@@ -1,0 +1,408 @@
+path,tipo,pred_42,pred_43,pred_44,y,grp,pred_ft_ImageNet,pred_ft_roya (RAW)
+/content/campo/wheat_leaf/stripe_rust/lolr(164).JPG,roya amarilla,MR,0,MR,1,0,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(113).JPG,roya amarilla,R,R,MR,1,1,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(101).JPG,roya amarilla,MRMS,MR,MR,1,2,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(12).JPG,roya amarilla,MR,MR,MR,1,3,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(59).JPG,roya amarilla,MR,MR,MR,1,4,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(75).JPG,roya amarilla,MR,MR,MS,1,5,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(169).JPG,roya amarilla,MR,MR,MR,1,6,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(46).JPG,roya amarilla,MRMS,MS,MS,1,7,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(156).JPG,roya amarilla,MS,S,S,1,8,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(192).JPG,roya amarilla,MR,MR,MR,1,9,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(129).JPG,roya amarilla,MR,R,MR,1,10,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(112).JPG,roya amarilla,S,R,S,1,11,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(204).JPG,roya amarilla,MR,MS,MS,1,12,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(203).JPG,roya amarilla,MS,MS,S,1,13,sana,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(127).JPG,roya amarilla,MR,R,MR,1,14,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(189).JPG,roya amarilla,MR,MS,MR,1,15,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(110).JPG,roya amarilla,S,0,S,1,16,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(208).JPG,roya amarilla,MR,R,MS,1,17,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(138).JPG,roya amarilla,MS,MR,MS,1,18,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(62).JPG,roya amarilla,MR,MR,MR,1,19,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(23).JPG,roya amarilla,MR,0,MR,1,20,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(55).JPG,roya amarilla,MR,MR,MR,1,21,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(73).JPG,roya amarilla,MRMS,MR,MRMS,1,22,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(13).JPG,roya amarilla,0,R,MR,1,23,septoria,septoria
+/content/campo/wheat_leaf/stripe_rust/lolr(170).JPG,roya amarilla,MR,MR,MR,1,24,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(30).JPG,roya amarilla,MR,MR,MS,1,25,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(148).JPG,roya amarilla,MR,R,MR,1,26,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(92).JPG,roya amarilla,MRMS,MS,MS,1,27,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(158).JPG,roya amarilla,MRMS,0,MR,1,28,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(25).JPG,roya amarilla,MR,MR,MR,1,29,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(201).JPG,roya amarilla,MS,S,MS,1,30,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(38).JPG,roya amarilla,MR,0,MR,1,31,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(56).JPG,roya amarilla,MR,MR,MR,1,32,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(200).JPG,roya amarilla,MR,MR,MR,1,33,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(106).JPG,roya amarilla,MR,MR,MR,1,34,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(107).JPG,roya amarilla,MS,S,S,1,35,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(54).JPG,roya amarilla,MRMS,MR,MR,1,36,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(66).JPG,roya amarilla,S,S,S,1,37,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(51).JPG,roya amarilla,MR,MR,MR,1,38,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(166).JPG,roya amarilla,MR,0,MR,1,39,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(29).JPG,roya amarilla,MR,0,MR,1,40,sana,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(171).JPG,roya amarilla,MS,R,MS,1,41,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(26).JPG,roya amarilla,MR,MR,S,1,42,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(160).JPG,roya amarilla,MR,MR,MR,1,43,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(22).JPG,roya amarilla,MR,0,MR,1,44,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(114).JPG,roya amarilla,MS,0,MS,1,45,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(173).JPG,roya amarilla,MR,R,MR,1,46,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(68).JPG,roya amarilla,MS,0,S,1,47,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(43).JPG,roya amarilla,MS,MS,MS,1,48,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(157).JPG,roya amarilla,MR,0,MR,1,49,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(123).JPG,roya amarilla,MRMS,MR,MRMS,1,50,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(124).JPG,roya amarilla,S,R,S,1,51,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(185).JPG,roya amarilla,MR,MR,MR,1,52,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(63).JPG,roya amarilla,MR,MR,MR,1,53,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(32).JPG,roya amarilla,R,0,MR,1,54,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(15).JPG,roya amarilla,S,MR,MR,1,55,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(80).JPG,roya amarilla,MS,MR,MR,1,56,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(48).JPG,roya amarilla,MS,MR,MR,1,57,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(187).JPG,roya amarilla,MS,MS,S,1,58,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(78).JPG,roya amarilla,MR,0,MR,1,59,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(45).JPG,roya amarilla,MR,MR,MR,1,60,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(193).JPG,roya amarilla,MR,MS,MR,1,61,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(67).JPG,roya amarilla,MR,MR,MR,1,62,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(163).JPG,roya amarilla,MS,MS,MS,1,63,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(34).JPG,roya amarilla,MR,MR,MR,1,64,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(71).JPG,roya amarilla,MR,MR,MRMS,1,65,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(39).JPG,roya amarilla,MR,0,MR,1,66,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(116).JPG,roya amarilla,MRMS,0,MR,1,67,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(103).JPG,roya amarilla,MS,S,MS,1,68,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(194).JPG,roya amarilla,MS,MS,S,1,69,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(9).JPG,roya amarilla,MR,MR,MR,1,70,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(141).JPG,roya amarilla,MR,R,MR,1,71,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(102).JPG,roya amarilla,MRMS,MS,MS,1,72,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(117).JPG,roya amarilla,MRMS,MR,MS,1,73,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(94).JPG,roya amarilla,MR,R,MR,1,74,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(36).JPG,roya amarilla,MRMS,MR,MS,1,75,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(144).JPG,roya amarilla,MRMS,MR,MR,1,76,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(174).JPG,roya amarilla,MR,R,MR,1,77,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(40).JPG,roya amarilla,MR,0,MS,1,78,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(142).JPG,roya amarilla,S,R,MR,1,79,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(147).JPG,roya amarilla,MR,R,MR,1,80,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(50).JPG,roya amarilla,MS,0,MR,1,81,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(196).JPG,roya amarilla,MR,MR,S,1,82,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(172).JPG,roya amarilla,MR,MR,MR,1,83,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(60).JPG,roya amarilla,MR,MR,MR,1,84,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(130).JPG,roya amarilla,MR,MR,MR,1,85,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(14).JPG,roya amarilla,MR,0,MR,1,86,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(195).JPG,roya amarilla,MS,MS,MR,1,87,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(146).JPG,roya amarilla,MR,R,MR,1,88,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(47).JPG,roya amarilla,MR,0,MR,1,89,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(161).JPG,roya amarilla,MR,MR,MR,1,90,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(21).JPG,roya amarilla,MR,0,MR,1,91,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(17).JPG,roya amarilla,MR,MR,S,1,92,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(143).JPG,roya amarilla,MS,MR,MR,1,93,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(176).JPG,roya amarilla,MS,MR,MS,1,94,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(159).JPG,roya amarilla,MR,MR,MR,1,95,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(93).JPG,roya amarilla,MR,R,MR,1,96,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(3).JPG,roya amarilla,MR,MR,MR,1,97,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(58).JPG,roya amarilla,MR,0,MR,1,98,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(16).JPG,roya amarilla,MR,MR,MR,1,99,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(183).JPG,roya amarilla,MS,MS,MS,1,100,sana,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(90).JPG,roya amarilla,MR,MR,MR,1,101,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(199).JPG,roya amarilla,MR,R,MR,1,102,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(81).JPG,roya amarilla,MS,MR,MS,1,103,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(89).JPG,roya amarilla,MR,MR,MS,1,104,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(35).JPG,roya amarilla,MRMS,MS,S,1,105,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(65).JPG,roya amarilla,MR,MR,MR,1,106,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(206).JPG,roya amarilla,MR,R,S,1,107,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(205).JPG,roya amarilla,MR,R,S,1,108,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(180).JPG,roya amarilla,MR,MR,MR,1,109,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(72).JPG,roya amarilla,MRMS,MR,MR,1,110,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(1).JPG,roya amarilla,MR,R,MR,1,111,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(182).JPG,roya amarilla,MR,MR,MR,1,112,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(19).JPG,roya amarilla,MR,0,MR,1,113,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(151).JPG,roya amarilla,MR,MR,MR,1,114,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(134).JPG,roya amarilla,MR,MR,R,1,115,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(57).JPG,roya amarilla,MS,MS,MS,1,116,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(179).JPG,roya amarilla,MR,R,MRMS,1,117,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(99).JPG,roya amarilla,MRMS,MR,MS,1,118,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(119).JPG,roya amarilla,S,R,S,1,119,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(126).JPG,roya amarilla,MR,R,MR,1,120,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(109).JPG,roya amarilla,MR,R,MR,1,121,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(61).JPG,roya amarilla,MS,MR,S,1,122,septoria,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(70).JPG,roya amarilla,MR,MR,MR,1,123,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(97).JPG,roya amarilla,MR,0,MR,1,124,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(184).JPG,roya amarilla,MS,S,S,1,125,sana,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(52).JPG,roya amarilla,MRMS,MR,MRMS,1,126,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(165).JPG,roya amarilla,MR,0,MR,1,127,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(100).JPG,roya amarilla,MRMS,MS,MS,1,128,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(8).JPG,roya amarilla,MR,R,MR,1,129,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(122).JPG,roya amarilla,MRMS,MR,MS,1,130,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(69).JPG,roya amarilla,MRMS,MR,R,1,131,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(137).JPG,roya amarilla,MR,MR,MR,1,132,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(178).JPG,roya amarilla,MS,MR,MS,1,133,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(136).JPG,roya amarilla,MR,MR,MR,1,134,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(31).JPG,roya amarilla,MR,0,MR,1,135,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(76).JPG,roya amarilla,MRMS,MR,MRMS,1,136,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(4).JPG,roya amarilla,MR,0,MR,1,137,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(181).JPG,roya amarilla,MS,MR,MS,1,138,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(150).JPG,roya amarilla,MS,MR,MS,1,139,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(186).JPG,roya amarilla,MR,R,S,1,140,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(2).JPG,roya amarilla,MS,S,MR,1,141,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(11).JPG,roya amarilla,MR,MR,MR,1,142,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(82).JPG,roya amarilla,MR,MR,MR,1,143,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(44).JPG,roya amarilla,MR,MR,MS,1,144,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(88).JPG,roya amarilla,MRMS,MS,MS,1,145,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(197).JPG,roya amarilla,MS,MS,MS,1,100,sana,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(24).JPG,roya amarilla,MR,R,MR,1,146,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(177).JPG,roya amarilla,MR,MR,MR,1,147,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(20).JPG,roya amarilla,MR,0,MR,1,148,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(131).JPG,roya amarilla,MS,MR,S,1,149,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(175).JPG,roya amarilla,MR,MR,MR,1,150,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(87).JPG,roya amarilla,MRMS,MR,MRMS,1,151,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(168).JPG,roya amarilla,MR,R,MR,1,152,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(125).JPG,roya amarilla,MR,0,MR,1,153,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(84).JPG,roya amarilla,MRMS,MRMS,MRMS,1,154,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(153).JPG,roya amarilla,MRMS,MRMS,MRMS,1,155,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(91).JPG,roya amarilla,MRMS,MR,MRMS,1,156,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(108).JPG,roya amarilla,S,R,MR,1,157,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(74).JPG,roya amarilla,MR,MR,MRMS,1,158,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(28).JPG,roya amarilla,MR,MR,MR,1,159,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(188).JPG,roya amarilla,MS,S,S,1,160,sana,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(207).JPG,roya amarilla,MS,MS,MS,1,161,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(37).JPG,roya amarilla,MR,MR,MR,1,162,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(198).JPG,roya amarilla,MR,R,MR,1,163,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(41).JPG,roya amarilla,MR,MR,MR,1,164,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(10).JPG,roya amarilla,MR,MR,MRMS,1,165,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(145).JPG,roya amarilla,MR,R,MR,1,166,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(167).JPG,roya amarilla,MR,MR,MR,1,167,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(96).JPG,roya amarilla,MR,R,S,1,168,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(5).JPG,roya amarilla,MR,0,MR,1,169,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(105).JPG,roya amarilla,MRMS,MS,MR,1,170,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(6).JPG,roya amarilla,MR,R,MR,1,171,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(18).JPG,roya amarilla,MR,MR,MR,1,172,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(79).JPG,roya amarilla,MR,0,MR,1,173,sana,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(104).JPG,roya amarilla,MR,MR,MR,1,174,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(49).JPG,roya amarilla,MS,MR,MR,1,175,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(135).JPG,roya amarilla,MR,MR,MR,1,176,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(85).JPG,roya amarilla,MR,MR,MR,1,177,sana,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(53).JPG,roya amarilla,MR,R,S,1,178,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(162).JPG,roya amarilla,MS,0,MR,1,179,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(77).JPG,roya amarilla,MR,0,MR,1,180,septoria,septoria
+/content/campo/wheat_leaf/stripe_rust/lolr(83).JPG,roya amarilla,MR,MR,MRMS,1,181,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(64).JPG,roya amarilla,MR,MR,MR,1,182,sana,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(152).JPG,roya amarilla,MRMS,MRMS,0,1,183,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(149).JPG,roya amarilla,MR,MR,MR,1,184,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(155).JPG,roya amarilla,MR,MR,MR,1,185,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(202).JPG,roya amarilla,MR,MS,S,1,186,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(7).JPG,roya amarilla,MR,MR,MR,1,187,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(133).JPG,roya amarilla,S,R,S,1,188,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(42).JPG,roya amarilla,MR,0,MR,1,189,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(120).JPG,roya amarilla,MRMS,MS,MS,1,190,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(33).JPG,roya amarilla,MR,0,MR,1,191,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(98).JPG,roya amarilla,MRMS,MS,MS,1,192,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(132).JPG,roya amarilla,MS,0,MR,1,193,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(111).JPG,roya amarilla,S,0,S,1,194,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(154).JPG,roya amarilla,MS,MR,MR,1,195,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(115).JPG,roya amarilla,MRMS,MR,MR,1,196,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(140).JPG,roya amarilla,MR,MR,MR,1,197,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(128).JPG,roya amarilla,MR,MR,MR,1,198,sana,sana
+/content/campo/wheat_leaf/stripe_rust/lolr(86).JPG,roya amarilla,MR,MR,0,1,199,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(121).JPG,roya amarilla,MRMS,R,MS,1,200,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(139).JPG,roya amarilla,MR,R,MR,1,201,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(190).JPG,roya amarilla,MR,MR,MR,1,202,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(27).JPG,roya amarilla,MR,R,MR,1,203,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(191).JPG,roya amarilla,MR,MR,MR,1,204,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(118).JPG,roya amarilla,MRMS,R,S,1,205,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/stripe_rust/lolr(95).JPG,roya amarilla,MR,R,S,1,206,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/septoria/los(59).JPG,septoria,MS,0,MS,2,207,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(67).JPG,septoria,MR,0,0,2,208,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(4).JPG,septoria,MR,MR,MR,2,209,roya amarilla,roya amarilla
+/content/campo/wheat_leaf/septoria/los(49).JPG,septoria,MS,0,0,2,210,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(61).JPG,septoria,MR,MR,MR,2,211,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(84).JPG,septoria,MS,0,MS,2,212,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(68).JPG,septoria,MS,MS,MR,2,213,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(56).JPG,septoria,MR,0,MS,2,214,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(55).JPG,septoria,0,0,0,2,215,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(80).JPG,septoria,MR,MR,MR,2,216,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(40).JPG,septoria,MR,MR,MR,2,217,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(88).JPG,septoria,R,0,MR,2,218,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(44).JPG,septoria,S,MR,0,2,219,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(41).JPG,septoria,S,MR,S,2,220,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(46).JPG,septoria,MR,MR,MR,2,221,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(42).JPG,septoria,S,R,0,2,222,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(81).JPG,septoria,MR,0,MR,2,223,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(36).JPG,septoria,MS,MR,MR,2,224,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(2).JPG,septoria,MS,R,S,2,225,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(60).JPG,septoria,MR,MR,MR,2,226,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(52).JPG,septoria,MR,0,0,2,227,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(50).JPG,septoria,MR,MR,0,2,228,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(34).JPG,septoria,MS,R,MR,2,229,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(14).JPG,septoria,MR,R,MR,2,230,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(13).JPG,septoria,MR,R,MR,2,231,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(11).JPG,septoria,MR,R,S,2,232,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(48).JPG,septoria,MS,MR,MR,2,233,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(70).JPG,septoria,MR,MR,MR,2,234,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(15).JPG,septoria,MR,R,S,2,235,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(7).JPG,septoria,MS,R,S,2,236,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(69).JPG,septoria,MS,MR,MR,2,237,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(43).JPG,septoria,MR,R,MR,2,238,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(10).JPG,septoria,MR,MR,S,2,239,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(12).JPG,septoria,S,R,S,2,240,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(32).JPG,septoria,MR,R,MR,2,241,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(83).JPG,septoria,MR,0,MR,2,242,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(23).JPG,septoria,MR,0,MR,2,243,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(18).JPG,septoria,MS,0,S,2,244,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(24).JPG,septoria,MS,MR,MS,2,245,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(94).JPG,septoria,MR,MR,MR,2,246,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(39).JPG,septoria,MS,S,MS,2,247,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(26).JPG,septoria,MR,MR,MRMS,2,248,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(16).JPG,septoria,MR,R,S,2,249,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(78).JPG,septoria,MS,S,MS,2,250,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(1).JPG,septoria,MR,MR,MRMS,2,251,septoria,roya amarilla
+/content/campo/wheat_leaf/septoria/los(37).JPG,septoria,MR,R,S,2,252,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(76).JPG,septoria,MS,MR,0,2,253,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(21).JPG,septoria,MR,R,S,2,254,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(92).JPG,septoria,MS,0,R,2,255,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(35).JPG,septoria,MS,0,MS,2,256,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(58).JPG,septoria,MR,R,MR,2,257,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(96).JPG,septoria,MS,R,MR,2,258,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(6).JPG,septoria,MS,R,MRMS,2,259,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(97).JPG,septoria,MR,0,MR,2,260,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(53).JPG,septoria,MR,MR,0,2,261,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(90).JPG,septoria,MR,R,MR,2,262,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(62).JPG,septoria,MR,MR,MR,2,263,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(22).JPG,septoria,MR,R,MS,2,264,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(8).JPG,septoria,S,R,S,2,265,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(63).JPG,septoria,MR,MR,MR,2,266,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(87).JPG,septoria,MS,0,R,2,267,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(75).JPG,septoria,MS,MS,MS,2,268,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(31).JPG,septoria,MR,0,0,2,269,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(20).JPG,septoria,MR,R,MR,2,270,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(72).JPG,septoria,MR,MR,MR,2,271,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(89).JPG,septoria,MR,R,MR,2,272,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(82).JPG,septoria,MS,S,S,2,273,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(28).JPG,septoria,MR,R,MRMS,2,274,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(45).JPG,septoria,MR,0,MR,2,275,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(93).JPG,septoria,MS,0,R,2,276,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(29).JPG,septoria,MR,R,MR,2,277,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(77).JPG,septoria,S,S,S,2,278,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(33).JPG,septoria,MR,MR,MR,2,279,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(95).JPG,septoria,MS,0,MR,2,280,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(17).JPG,septoria,S,R,S,2,281,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(51).JPG,septoria,MR,MR,MR,2,282,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(65).JPG,septoria,MR,MR,MR,2,283,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(73).JPG,septoria,MS,S,MS,2,284,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(54).JPG,septoria,MR,MR,0,2,285,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(66).JPG,septoria,MR,R,MR,2,286,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(30).JPG,septoria,MR,R,0,2,287,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(74).JPG,septoria,MRMS,R,MS,2,288,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(25).JPG,septoria,MR,R,MR,2,289,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(27).JPG,septoria,MR,MR,MR,2,290,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(57).JPG,septoria,MS,MR,MS,2,291,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(64).JPG,septoria,MR,MR,0,2,292,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(71).JPG,septoria,MR,MR,MR,2,293,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(47).JPG,septoria,MR,R,MR,2,294,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(79).JPG,septoria,MR,0,0,2,295,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(85).JPG,septoria,MR,R,MRMS,2,296,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(3).JPG,septoria,MS,MR,MR,2,297,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(91).JPG,septoria,MS,R,MR,2,298,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(19).JPG,septoria,MR,R,S,2,299,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(38).JPG,septoria,MR,R,MR,2,300,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(86).JPG,septoria,MS,0,MR,2,301,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(9).JPG,septoria,S,S,S,2,302,septoria,septoria
+/content/campo/wheat_leaf/septoria/los(5).JPG,septoria,MS,R,MR,2,303,septoria,septoria
+/content/campo/wheat_leaf/Healthy/loh(92).JPG,sana,0,0,0,0,304,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(7).JPG,sana,MR,R,MR,0,305,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(18).JPG,sana,MR,0,MR,0,306,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(31).JPG,sana,MR,MR,MR,0,307,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(102).JPG,sana,0,0,0,0,308,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(15).JPG,sana,MR,MR,MR,0,309,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(91).JPG,sana,MR,0,0,0,310,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(99).JPG,sana,MR,MR,MR,0,311,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(32).JPG,sana,MR,MR,MR,0,312,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(77).JPG,sana,0,0,MR,0,313,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(97).JPG,sana,MR,R,MR,0,314,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(73).JPG,sana,MS,0,R,0,315,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(49).JPG,sana,MR,R,MR,0,316,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(61).JPG,sana,MR,0,MR,0,317,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(100).JPG,sana,MR,0,MR,0,318,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(59).JPG,sana,MR,MR,MR,0,319,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(94).JPG,sana,MR,0,0,0,320,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(30).JPG,sana,MR,0,MR,0,321,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(89).JPG,sana,MR,0,MR,0,322,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(38).JPG,sana,MR,MS,S,0,323,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(10).JPG,sana,MR,MR,MR,0,324,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(93).JPG,sana,MR,0,0,0,325,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(17).JPG,sana,MR,R,MR,0,326,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(84).JPG,sana,MR,MR,MR,0,327,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(101).JPG,sana,MR,0,MR,0,328,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(74).JPG,sana,MR,0,MR,0,329,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(33).JPG,sana,MS,MS,S,0,330,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(11).JPG,sana,MR,0,MR,0,331,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(70).JPG,sana,MR,MR,MR,0,332,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(85).JPG,sana,MR,0,MR,0,333,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(19).JPG,sana,MR,MR,MR,0,334,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(56).JPG,sana,MR,0,MR,0,335,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(13).JPG,sana,MR,MR,MR,0,336,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(35).JPG,sana,MR,0,MR,0,337,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(78).JPG,sana,MR,R,MR,0,338,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(53).JPG,sana,MS,MS,S,0,339,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(54).JPG,sana,MR,MR,MR,0,327,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(47).JPG,sana,MR,0,MR,0,340,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(2).JPG,sana,MR,0,MR,0,341,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(39).JPG,sana,MR,MS,MR,0,342,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(5).JPG,sana,MR,MR,MR,0,343,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(1).JPG,sana,MR,MR,MR,0,344,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(72).JPG,sana,MR,R,MR,0,345,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(82).JPG,sana,MR,0,0,0,346,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(86).JPG,sana,MR,0,MR,0,347,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(83).JPG,sana,0,0,0,0,348,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(20).JPG,sana,MR,MR,MR,0,349,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(9).JPG,sana,MR,MR,MR,0,350,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(66).JPG,sana,MR,R,MR,0,351,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(81).JPG,sana,0,0,0,0,352,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(96).JPG,sana,S,R,0,0,353,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(16).JPG,sana,MR,MR,MR,0,354,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(51).JPG,sana,MR,0,MR,0,355,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(26).JPG,sana,MR,MR,MR,0,356,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(76).JPG,sana,MR,0,MR,0,357,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(98).JPG,sana,MS,0,0,0,358,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(62).JPG,sana,MR,0,MR,0,359,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(34).JPG,sana,MR,0,MR,0,360,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(4).JPG,sana,MR,MR,MR,0,361,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(6).JPG,sana,MR,R,MR,0,362,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(71).JPG,sana,MR,0,S,0,363,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(80).JPG,sana,MR,R,MR,0,364,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(68).JPG,sana,MR,0,MR,0,365,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(87).JPG,sana,MR,0,MR,0,366,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(45).JPG,sana,MR,0,MR,0,367,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(21).JPG,sana,MR,0,MR,0,368,roya amarilla,sana
+/content/campo/wheat_leaf/Healthy/loh(65).JPG,sana,MR,MR,MR,0,369,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(60).JPG,sana,MR,0,MR,0,370,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(46).JPG,sana,MR,0,MR,0,371,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(90).JPG,sana,MR,0,0,0,372,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(14).JPG,sana,MR,0,MR,0,373,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(95).JPG,sana,R,R,0,0,374,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(88).JPG,sana,0,0,0,0,375,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(55).JPG,sana,MR,0,MR,0,335,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(24).JPG,sana,MR,MR,MR,0,376,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(43).JPG,sana,MR,MR,MR,0,377,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(29).JPG,sana,MR,MR,MR,0,378,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(40).JPG,sana,MR,MR,MR,0,379,sana,roya amarilla
+/content/campo/wheat_leaf/Healthy/loh(37).JPG,sana,MR,0,MR,0,380,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(44).JPG,sana,MR,MR,MR,0,381,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(52).JPG,sana,MR,MR,MR,0,382,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(27).JPG,sana,MR,MR,MR,0,383,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(25).JPG,sana,MR,MR,MR,0,384,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(75).JPG,sana,MR,R,MR,0,385,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(58).JPG,sana,MR,0,MR,0,386,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(69).JPG,sana,MR,0,MR,0,387,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(48).JPG,sana,MR,0,MR,0,388,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(3).JPG,sana,MR,0,MR,0,389,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(22).JPG,sana,MR,R,MR,0,390,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(50).JPG,sana,MR,MR,MR,0,391,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(23).JPG,sana,MR,R,MR,0,392,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(12).JPG,sana,MR,0,MR,0,393,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(79).JPG,sana,0,R,0,0,394,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(57).JPG,sana,MR,MR,MR,0,395,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(63).JPG,sana,MR,0,MR,0,396,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(41).JPG,sana,MR,0,MR,0,397,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(36).JPG,sana,MR,MR,MR,0,398,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(42).JPG,sana,MR,0,MR,0,399,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(8).JPG,sana,MR,0,MR,0,400,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(64).JPG,sana,MR,0,MR,0,401,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(28).JPG,sana,MR,MR,MR,0,402,sana,sana
+/content/campo/wheat_leaf/Healthy/loh(67).JPG,sana,MR,MR,MR,0,403,sana,sana

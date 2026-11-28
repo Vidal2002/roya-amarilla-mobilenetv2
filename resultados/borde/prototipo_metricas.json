@@ -1,0 +1,17 @@
+{
+  "mensajes_publicados": 813,
+  "mensajes_almacenados": 813,
+  "mensajes_perdidos": 0,
+  "exactitud_en_servidor": 0.6703567035670357,
+  "exactitud_4_grupos_en_servidor": 0.7995079950799509,
+  "bytes_json_media": 150.01476014760146,
+  "bytes_json_max": 154,
+  "bytes_trama_binaria": 11,
+  "preproceso_ms_mediana": 6.2,
+  "inferencia_ms_mediana": 9.0,
+  "captura_total_ms_mediana": 15.2,
+  "captura_total_ms_p95": 40.13999999999999,
+  "retardo_broker_ms_mediana": 0.5207061767578125,
+  "retardo_broker_ms_p95": 2.720260620117187,
+  "duracion_total_s": 16.8
+}
